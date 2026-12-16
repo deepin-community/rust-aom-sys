@@ -1,20 +1,21 @@
 Source: rust-aom-sys
 Section: rust
 Priority: optional
-Build-Depends: debhelper (>= 12),
- dh-cargo (>= 25),
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo,
  cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-bindgen-0.66+default-dev <!nocheck>,
+ librust-bindgen-0.71+default-dev <!nocheck>,
  librust-system-deps-7+default-dev <!nocheck>,
  libaom-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Uploaders:
  Sebastian Ramacher <sramacher@debian.org>
-Standards-Version: 4.6.2
+Standards-Version: 4.7.0
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/aom-sys]
 Vcs-Browser: https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/aom-sys
+Homepage: https://github.com/rust-av/aom-rs
 X-Cargo-Crate: aom-sys
 Rules-Requires-Root: no
 
@@ -23,7 +24,7 @@ Architecture: any
 Multi-Arch: same
 Depends:
  ${misc:Depends},
- librust-bindgen-0.66+default-dev,
+ librust-bindgen-0.71+default-dev,
  librust-system-deps-7+default-dev,
  libaom-dev
 Provides:
